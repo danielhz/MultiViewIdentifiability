@@ -18,6 +18,11 @@ date-released: "2026-06-23"
 license: Apache-2.0
 repository-code: "https://github.com/danielhz/MultiViewIdentifiability"
 url: "https://github.com/danielhz/MultiViewIdentifiability"
+repository-artifact: "https://doi.org/10.18419/DARUS-6292"
+identifiers:
+  - type: doi
+    value: "10.18419/DARUS-6292"
+    description: "Archived artifacts (DaRUS)"
 keywords:
   - "Lean 4"
   - "formal verification"

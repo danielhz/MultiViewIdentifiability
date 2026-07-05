@@ -92,6 +92,12 @@ listed in [`COVERAGE.md`](COVERAGE.md).
 - Ratan Bahadur Thapa
 - Daniel Hernández
 
+## Citation
+
+Archived at DaRUS: <https://doi.org/10.18419/DARUS-6292> (please cite this DOI). The deposit
+is a single combined archive covering both this formalization and the companion experiment
+code.
+
 ## Related
 
 Companion experiment-code repository (independent companion project): https://github.com/danielhz/query-identifiability.
