@@ -94,7 +94,11 @@ listed in [`COVERAGE.md`](COVERAGE.md).
 
 ## Citation
 
-Archived at DaRUS: <https://doi.org/10.18419/DARUS-6292> (please cite this DOI). The deposit
+If you use this formalization, please cite: Thapa & Hernández, *Identifiability of Relational
+Queries in Multi-View Pretraining*, arXiv:2607.04735 (2026),
+<https://arxiv.org/abs/2607.04735>.
+
+Archived at DaRUS: <https://doi.org/10.18419/DARUS-6292>. The deposit
 is a single combined archive covering both this formalization and the companion experiment
 code.
 
